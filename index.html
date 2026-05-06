@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Érick Jacquin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="landing-pai">
+
+        <!-- Lado Esquerdo -->
+        <section class="lado-esquerdo">
+
+            <header class="logo-area">
+                <h1>Érick Jacquin</h1>
+            </header>
+
+            <article class="content">
+                <h2>Você quer ser vergonha da profissão?</h2>
+                <p class="subtitle">Aprenda culinária profissional de verdade</p>
+                <p class="texto">
+                    Domine técnicas francesas, brasileiras e de alto nível com o chef mais exigente do Brasil.
+                </p>
+            </article>
+
+            <form class="dados" id="form-inscricao">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu E-mail" required>
+                <input type="tel" placeholder="Seu WhatsApp" required>
+                <button type="submit">MATRICULAR-SE</button>
+            </form>
+
+        </section>
+
+        <!-- Lado Direito -->
+        <section class="lado-direito">
+            <img src="ErickJacquin.jpg" alt="Érick Jacquin" class="coz">
+        </section>
+
+    </main>
+
+    <script>
+        document.getElementById('form-inscricao').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Inscrição realizada com sucesso!');
+        });
+    </script>
+
+</body>
+</html>
